@@ -2,7 +2,7 @@
 
 An interactive cost calculator and FinOps dashboard that models the monthly AWS bill for a multi-tier web application, simulates architectural optimizations, and shows before-and-after savings.
 
-- **Live Demo:** https://your-cost-optimizer.vercel.app
+- **Live Demo:** https://week10-finops-cost-optimizer.vercel.app/
 - **Video Demonstration:** https://youtu.be/your-video-id
 
 ## Architecture Overview & Baseline Workload
